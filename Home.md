@@ -17,6 +17,7 @@
 |||
 |----------------------------|---------------------------------|
 | Arduino UNO | [[/imatges/arduino-uno.jpg]] |
+| Controlador dual de motors L298N |  [[/imatges/L298N.jpg]]| 
 
 
 <a name="arquitectura"/>
