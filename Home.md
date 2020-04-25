@@ -19,25 +19,25 @@
 
 <a name="elements"/>
 
-## Elements necessaris
+### Elements necessaris
 
 
 <a name="arquitectura"/>
 
-## Arquitectura
+### Arquitectura
 
 <a name="arduino"/>
 
-## Arduino
+### Arduino
 
 <a name="motors"/>
 
-## Motors
+### Motors
 
 <a name="l298n"/>
 
-## L298N
+### L298N
 
 <a name="codi"/>
 
-## Codi
+### Codi
