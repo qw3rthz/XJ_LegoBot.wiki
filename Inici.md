@@ -1,2 +1,0 @@
-# Benvingut a la LegoBotPedia!
-
