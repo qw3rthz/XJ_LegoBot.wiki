@@ -23,7 +23,7 @@
 
 |||
 |----------------------------|---------------------------------|
-| ![](/imatges/arduino-uno.jpg  "Arduino UNO") | Arduino UNO |
+| Arduino UNO | [[/imatges/arduino-uno.jpg]] |
 
 
 <a name="arquitectura"/>
