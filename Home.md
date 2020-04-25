@@ -21,6 +21,10 @@
 
 ### Elements necessaris
 
+|||
+|----------------------------|---------------------------------|
+| ![](/imatges/arduino-uno.jpg  "Arduino UNO") | Arduino UNO |
+
 
 <a name="arquitectura"/>
 
