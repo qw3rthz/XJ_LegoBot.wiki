@@ -1,18 +1,11 @@
 # XJ-LegoBot
 ## Construïm un robot per passar l'estona.
 
-#### Índex  
-[Elements necessaris](#elements)
-
-[Arquitectura](#arquitectura)
-
-[Arduino](#arduino)
-
-[Motors](#motors)
-
-[L298N](#l298n)
-
-[Codi](#codi)
+| Índex  ||
+|||
+|[Elements necessaris](#elements)|[Arquitectura](#arquitectura)|
+|[Arduino](#arduino)|[Motors](#motors)|
+|[L298N](#l298n)|[Codi](#codi)|
 
 ***
 ***
