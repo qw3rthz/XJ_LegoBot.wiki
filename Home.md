@@ -3,29 +3,41 @@
 
 #### Índex  
 [Elements necessaris](#elements)
+
 [Arquitectura](#arquitectura)
+
 [Arduino](#arduino)
+
 [Motors](#motors)
+
 [L298N](#l298n)
+
 [Codi](#codi)
 
 ***
 ***
 
 <a name="elements"/>
+
 ## Elements necessaris
 
+
 <a name="arquitectura"/>
+
 ## Arquitectura
 
 <a name="arduino"/>
+
 ## Arduino
 
 <a name="motors"/>
+
 ## Motors
 
 <a name="l298n"/>
+
 ## L298N
 
 <a name="codi"/>
+
 ## Codi
