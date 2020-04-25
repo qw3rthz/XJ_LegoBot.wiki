@@ -1,5 +1,5 @@
-# XJ-LegoBot.
-##Construïm un robot per passar l'estona.
+# XJ-LegoBot
+## Construïm un robot per passar l'estona.
 
 #### Índex  
 [Elements necessaris](#elements)
