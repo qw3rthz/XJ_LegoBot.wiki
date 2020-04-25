@@ -1,1 +1,2 @@
-Welcome to the LegoBot wiki!
+# Benvingut a la LegoBotPedia!
+
