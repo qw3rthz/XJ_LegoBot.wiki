@@ -25,6 +25,8 @@
 
 ### Arquitectura
 
+ [[/imatges/HC-SR04.jpeg]]
+ 
 <a name="arduino"/>
 
 ### Arduino
@@ -40,3 +42,5 @@
 <a name="codi"/>
 
 ### Codi
+
+#### Llibreries necessaries
