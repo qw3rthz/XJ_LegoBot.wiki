@@ -25,7 +25,7 @@
 
 ### Arquitectura
 
- [[/imatges/HC-SR04.jpeg]]
+ [[/imatges/Arquitectura.png]]
  
 <a name="arduino"/>
 
