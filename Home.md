@@ -16,10 +16,10 @@
 
 |||
 |----------------------------|---------------------------------|
-| Arduino UNO| [[/imatges/arduino-uno.jpg]] |
-| Controlador dual de motors L298N|  [[/imatges/L298N.jpg]]| 
-| Detector de distància ultrasònic HC-SR04|  [[/imatges/HC-SR04.jpeg]]| 
-|Vehícle|[[/imatges/Vehicle-1.jpg]]|
+| 1 Arduino UNO| [[/imatges/arduino-uno.jpg]] |
+| 1 Controlador dual de motors L298N|  [[/imatges/L298N.jpg]]| 
+| 2 Detector de distància ultrasònic HC-SR04|  [[/imatges/HC-SR04.jpeg]]| 
+|1 Vehícle|[[/imatges/Vehicle-1.jpg]]|
 
 <a name="arquitectura"/>
 
