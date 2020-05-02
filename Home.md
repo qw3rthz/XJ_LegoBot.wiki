@@ -8,8 +8,6 @@
 |[L298N](#l298n)|[Codi](#codi)|
 
 ***
-***
-
 <a name="elements"/>
 
 ### Elements necessaris
@@ -18,7 +16,7 @@
 |----------------------------|---------------------------------|
 | 1 Arduino UNO| [[/imatges/arduino-uno.jpg]] |
 | 1 Controlador dual de motors L298N|  [[/imatges/L298N.jpg]]| 
-| 2 Detector de distància ultrasònic HC-SR04|  [[/imatges/HC-SR04.jpeg]]| 
+| 2 Detectors de distància ultrasònics HC-SR04|  [[/imatges/HC-SR04.jpeg]]| 
 |1 Vehícle|[[/imatges/Vehicle-1.jpg]]|
 
 ***
@@ -27,19 +25,23 @@
 ### Arquitectura
 
  [[/imatges/Arquitectura.png]]
- 
+
+*** 
 <a name="arduino"/>
 
 ### Arduino
 
+***
 <a name="motors"/>
 
 ### Motors
 
+***
 <a name="l298n"/>
 
 ### L298N
 
+***
 <a name="codi"/>
 
 ### Codi
