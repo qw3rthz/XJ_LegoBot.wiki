@@ -21,6 +21,7 @@
 | 2 Detector de distància ultrasònic HC-SR04|  [[/imatges/HC-SR04.jpeg]]| 
 |1 Vehícle|[[/imatges/Vehicle-1.jpg]]|
 
+***
 <a name="arquitectura"/>
 
 ### Arquitectura
